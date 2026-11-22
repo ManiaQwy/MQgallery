@@ -94,6 +94,9 @@ import indoctrgif from './assets/gifs/poster31gif.webp'
 import amondoposter from './assets/posters/kinomondopostertexparmcintosh.webp'
 import amondogif from './assets/gifs/poster32gif.webp'
 
+import posterposter from './assets/posters/halftoneslpfinal.webp'
+import postergif from './assets/gifs/poster33gif.webp'
+
 
 
 
@@ -257,6 +260,11 @@ export const GALLERY_DATA = {
         poster: amondoposter,
         gif: amondogif,
         title: "amondo_dkf.png"
+    },
+    halftoneslop:{
+        poster: posterposter,
+        gif: postergif,
+        title: "next time, at hydrozagadka:.png"
     }
 }
 
