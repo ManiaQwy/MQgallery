@@ -97,6 +97,9 @@ import amondogif from './assets/gifs/poster32gif.webp'
 import posterposter from './assets/posters/halftoneslpfinal.webp'
 import postergif from './assets/gifs/poster33gif.webp'
 
+import backposter from './assets/posters/posturaty.webp'
+import backgif from './assets/gifs/poster34gif.webp'
+
 
 
 
@@ -265,6 +268,11 @@ export const GALLERY_DATA = {
         poster: posterposter,
         gif: postergif,
         title: "next time, at hydrozagadka:.png"
+    },
+    posturaty:{
+        poster: backposter,
+        gif: backgif,
+        title: "precloslup.png"
     }
 }
 
