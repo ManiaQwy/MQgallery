@@ -100,6 +100,8 @@ import postergif from './assets/gifs/poster33gif.webp'
 import backposter from './assets/posters/posturaty.webp'
 import backgif from './assets/gifs/poster34gif.webp'
 
+import fulllifeposter from './assets/posters/pelnia.webp'
+import fulllifegif from './assets/gifs/poster35gif.webp'
 
 
 
@@ -267,12 +269,17 @@ export const GALLERY_DATA = {
     halftoneslop:{
         poster: posterposter,
         gif: postergif,
-        title: "next time, at hydrozagadka:.png"
+        title: "hydrorozwiazanie.png"
     },
     posturaty:{
         poster: backposter,
         gif: backgif,
         title: "precloslup.png"
+    },
+    fulllife:{
+        poster: fulllifeposter,
+        gif: fulllifegif,
+        title: "moje prace to larp bo nie cpam.png"
     }
 }
 
